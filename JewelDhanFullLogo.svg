@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 330"><defs><linearGradient id="sheen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#e0b04c" stop-opacity=".30"/><stop offset="1" stop-color="#e0b04c" stop-opacity="0"/></radialGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbeab0"/><stop offset=".3" stop-color="#d8aa48"/><stop offset=".55" stop-color="#f4dc8f"/><stop offset=".8" stop-color="#b6842a"/><stop offset="1" stop-color="#e6c470"/></linearGradient>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16161f"/><stop offset="1" stop-color="#040407"/></linearGradient></defs><rect width="400" height="330" fill="#07070b"/><circle cx="200" cy="102.5" r="123.5" fill="url(#glow)"/>
+<polygon points="161.0,44.0 200.0,44.0 177.9,83.0" fill="#fff6cf"/>
+<polygon points="200.0,44.0 239.0,44.0 222.1,83.0" fill="#f6dc8a"/>
+<polygon points="161.0,44.0 177.9,83.0 135.0,83.0" fill="#d9a93f"/>
+<polygon points="239.0,44.0 222.1,83.0 265.0,83.0" fill="#b9862a"/>
+<polygon points="200.0,44.0 177.9,83.0 222.1,83.0" fill="#fbe9a4"/>
+<polygon points="135.0,83.0 177.9,83.0 200.0,163.6" fill="#c8963a"/>
+<polygon points="177.9,83.0 200.0,83.0 200.0,163.6" fill="#f2d27a"/>
+<polygon points="200.0,83.0 222.1,83.0 200.0,163.6" fill="#e3bb5a"/>
+<polygon points="222.1,83.0 265.0,83.0 200.0,163.6" fill="#8f6516"/>
+<polygon points="161.0,44.0 239.0,44.0 265.0,83.0 135.0,83.0" fill="url(#sheen)" opacity=".55"/>
+<polygon points="161.0,44.0 239.0,44.0 265.0,83.0 200.0,163.6 135.0,83.0" stroke="#fff3c8" stroke-width="1.2" stroke-linejoin="round" fill="none"/>
+<line x1="135.0" y1="83.0" x2="265.0" y2="83.0" stroke="#fff3c8" stroke-width="1.2" stroke-linejoin="round" fill="none"/>
+<line x1="161.0" y1="44.0" x2="177.9" y2="83.0" stroke="#fff3c8" stroke-width="1.2" stroke-linejoin="round" fill="none" opacity=".55"/>
+<line x1="200.0" y1="44.0" x2="177.9" y2="83.0" stroke="#fff3c8" stroke-width="1.2" stroke-linejoin="round" fill="none" opacity=".55"/>
+<line x1="200.0" y1="44.0" x2="222.1" y2="83.0" stroke="#fff3c8" stroke-width="1.2" stroke-linejoin="round" fill="none" opacity=".55"/>
+<line x1="239.0" y1="44.0" x2="222.1" y2="83.0" stroke="#fff3c8" stroke-width="1.2" stroke-linejoin="round" fill="none" opacity=".55"/>
+<line x1="177.9" y1="83.0" x2="200.0" y2="163.6" stroke="#fff3c8" stroke-width="1.2" stroke-linejoin="round" fill="none" opacity=".55"/>
+<line x1="222.1" y1="83.0" x2="200.0" y2="163.6" stroke="#fff3c8" stroke-width="1.2" stroke-linejoin="round" fill="none" opacity=".55"/>
+<line x1="200.0" y1="83.0" x2="200.0" y2="163.6" stroke="#fff3c8" stroke-width="1.2" stroke-linejoin="round" fill="none" opacity=".55"/>
+<path d="M267.6,23.199999999999996 Q267.6,38.8 283.20000000000005,38.8 Q267.6,38.8 267.6,54.4 Q267.6,38.8 252.00000000000003,38.8 Q267.6,38.8 267.6,23.199999999999996Z" fill="#fff3c8" opacity="1"/>
+<path d="M135.0,44.0 Q135.0,51.8 142.8,51.8 Q135.0,51.8 135.0,59.599999999999994 Q135.0,51.8 127.2,51.8 Q135.0,51.8 135.0,44.0Z" fill="#fbeab0" opacity="0.85"/>
+<path d="M280.6,77.15 Q280.6,83.0 286.45000000000005,83.0 Q280.6,83.0 280.6,88.85 Q280.6,83.0 274.75,83.0 Q280.6,83.0 280.6,77.15Z" fill="#f6dc8a" opacity="0.85"/>
+<text x="200" y="244" text-anchor="middle" font-size="40" letter-spacing="8" fill="url(#gold)" font-family="GFS Baskerville,FreeSerif,serif">JEWELDHAN</text>
+<line x1="100" y1="268" x2="176" y2="268" stroke="url(#gold)" stroke-width="1"/><line x1="224" y1="268" x2="300" y2="268" stroke="url(#gold)" stroke-width="1"/>
+<path d="M200,261 L205,268 L200,275 L195,268Z" fill="url(#gold)"/>
+<text x="200" y="304" text-anchor="middle" font-size="11" letter-spacing="7" fill="#b9a066" font-family="Inter,sans-serif">WHOLESALE JEWELLERY</text></svg>
